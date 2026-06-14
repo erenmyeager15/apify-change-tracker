@@ -1,0 +1,33 @@
+{
+  "name": "@fascinating-lentil/apify-change-tracker",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Reusable Apify change detection, snapshot, alert, and self-health helpers.",
+  "license": "Apache-2.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test dist/**/*.test.js",
+    "pack:local": "npm pack"
+  },
+  "peerDependencies": {
+    "apify": "^3.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "apify": "^3.4.4",
+    "typescript": "^5.9.2"
+  }
+}
